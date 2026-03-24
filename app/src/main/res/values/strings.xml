@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matte</string>
+    <string name="accessibility_service_description">Matte monitors text fields across all apps to detect @commands. When you type a command like @matte, @fix, @emoji, or @translate, Matte sends your text to your Ollama AI server and replaces it with the AI response.</string>
+    <string name="channel_name">Matte Service</string>
+    <string name="channel_description">Keeps Matte running in the background to detect @commands</string>
+</resources>
